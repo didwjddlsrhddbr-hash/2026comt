@@ -1,0 +1,8 @@
+num = input("2진수 입력: ")
+a = int(num[0])
+b = int(num[1])
+c = int(num[2])
+d = int(num[4])
+e = int(num[5])
+result = a*(2**2) + b*(2**1) + c*(2**0) + d*(2**(-1)) + e*(2**(-2))
+print("10진수 변환: ", result)
